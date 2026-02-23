@@ -57,7 +57,7 @@
             splitContainer1.Panel2.Controls.Add(dataGridView1);
             splitContainer1.Panel2.Paint += splitContainer1_Panel2_Paint;
             splitContainer1.Size = new Size(800, 450);
-            splitContainer1.SplitterDistance = 266;
+            splitContainer1.SplitterDistance = 153;
             splitContainer1.TabIndex = 0;
             // 
             // dataGridView1
@@ -68,7 +68,7 @@
             dataGridView1.Location = new Point(0, 0);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 51;
-            dataGridView1.Size = new Size(800, 180);
+            dataGridView1.Size = new Size(800, 293);
             dataGridView1.TabIndex = 0;
             // 
             // textBox1
