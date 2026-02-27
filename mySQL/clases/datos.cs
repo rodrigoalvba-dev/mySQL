@@ -1,7 +1,8 @@
-﻿using System;
+﻿using MySql.Data.MySqlClient;
+using System;
 using System.Collections.Generic;
+using System.Data;
 using System.Text;
-using MySql.Data.MySqlClient;
 
 namespace mySQL.clases
 {
@@ -38,23 +39,33 @@ namespace mySQL.clases
             }
         }
 
+        public DataSet ejecutar(string comando)
+        {
+            try
+            {
+                conectar();
+                MySqlDataAdapter da = new MySqlDataAdapter(comando, conexion);
+                DataSet ds = new DataSet();
+                da.Fill(ds);
+                return ds;
+            }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+            catch (Exception ex)
+            {
+                Console.WriteLine("Error: " + ex.Message);
+                return null;
+            }
+        }
 
     }
 }
+
+
+
+
+
+
+
+
+
+

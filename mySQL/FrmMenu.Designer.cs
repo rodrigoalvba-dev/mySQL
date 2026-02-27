@@ -31,6 +31,9 @@
             menuStrip1 = new MenuStrip();
             abrirToolStripMenuItem = new ToolStripMenuItem();
             catalogosToolStripMenuItem = new ToolStripMenuItem();
+            materiaToolStripMenuItem = new ToolStripMenuItem();
+            alumnosToolStripMenuItem = new ToolStripMenuItem();
+            profesoresToolStripMenuItem = new ToolStripMenuItem();
             menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
@@ -49,13 +52,32 @@
             abrirToolStripMenuItem.Name = "abrirToolStripMenuItem";
             abrirToolStripMenuItem.Size = new Size(73, 24);
             abrirToolStripMenuItem.Text = "Archivo";
-            abrirToolStripMenuItem.Click += this.abrirToolStripMenuItem_Click;
             // 
             // catalogosToolStripMenuItem
             // 
+            catalogosToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { materiaToolStripMenuItem, alumnosToolStripMenuItem, profesoresToolStripMenuItem });
             catalogosToolStripMenuItem.Name = "catalogosToolStripMenuItem";
             catalogosToolStripMenuItem.Size = new Size(90, 24);
             catalogosToolStripMenuItem.Text = "Catalogos";
+            // 
+            // materiaToolStripMenuItem
+            // 
+            materiaToolStripMenuItem.Name = "materiaToolStripMenuItem";
+            materiaToolStripMenuItem.Size = new Size(224, 26);
+            materiaToolStripMenuItem.Text = "Materia";
+            materiaToolStripMenuItem.Click += materiaToolStripMenuItem_Click;
+            // 
+            // alumnosToolStripMenuItem
+            // 
+            alumnosToolStripMenuItem.Name = "alumnosToolStripMenuItem";
+            alumnosToolStripMenuItem.Size = new Size(224, 26);
+            alumnosToolStripMenuItem.Text = "Alumnos";
+            // 
+            // profesoresToolStripMenuItem
+            // 
+            profesoresToolStripMenuItem.Name = "profesoresToolStripMenuItem";
+            profesoresToolStripMenuItem.Size = new Size(224, 26);
+            profesoresToolStripMenuItem.Text = "Profesores";
             // 
             // FrmMenu
             // 
@@ -66,6 +88,7 @@
             MainMenuStrip = menuStrip1;
             Name = "FrmMenu";
             Text = "Form1";
+            Load += FrmMenu_Load;
             menuStrip1.ResumeLayout(false);
             menuStrip1.PerformLayout();
             ResumeLayout(false);
@@ -77,5 +100,8 @@
         private MenuStrip menuStrip1;
         private ToolStripMenuItem abrirToolStripMenuItem;
         private ToolStripMenuItem catalogosToolStripMenuItem;
+        private ToolStripMenuItem materiaToolStripMenuItem;
+        private ToolStripMenuItem alumnosToolStripMenuItem;
+        private ToolStripMenuItem profesoresToolStripMenuItem;
     }
 }

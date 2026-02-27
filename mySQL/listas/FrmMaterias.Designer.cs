@@ -29,9 +29,9 @@
         private void InitializeComponent()
         {
             splitContainer1 = new SplitContainer();
-            dataGridView1 = new DataGridView();
-            textBox1 = new TextBox();
             button1 = new Button();
+            textBox1 = new TextBox();
+            dataGridView1 = new DataGridView();
             ((System.ComponentModel.ISupportInitialize)splitContainer1).BeginInit();
             splitContainer1.Panel1.SuspendLayout();
             splitContainer1.Panel2.SuspendLayout();
@@ -60,6 +60,22 @@
             splitContainer1.SplitterDistance = 153;
             splitContainer1.TabIndex = 0;
             // 
+            // button1
+            // 
+            button1.Location = new Point(481, 99);
+            button1.Name = "button1";
+            button1.Size = new Size(94, 29);
+            button1.TabIndex = 1;
+            button1.Text = "button1";
+            button1.UseVisualStyleBackColor = true;
+            // 
+            // textBox1
+            // 
+            textBox1.Location = new Point(23, 99);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(415, 27);
+            textBox1.TabIndex = 0;
+            // 
             // dataGridView1
             // 
             dataGridView1.AllowUserToOrderColumns = true;
@@ -70,22 +86,7 @@
             dataGridView1.RowHeadersWidth = 51;
             dataGridView1.Size = new Size(800, 293);
             dataGridView1.TabIndex = 0;
-            // 
-            // textBox1
-            // 
-            textBox1.Location = new Point(23, 99);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(415, 27);
-            textBox1.TabIndex = 0;
-            // 
-            // button1
-            // 
-            button1.Location = new Point(481, 99);
-            button1.Name = "button1";
-            button1.Size = new Size(94, 29);
-            button1.TabIndex = 1;
-            button1.Text = "button1";
-            button1.UseVisualStyleBackColor = true;
+            dataGridView1.CellContentClick += dataGridView1_CellContentClick;
             // 
             // FrmMaterias
             // 
