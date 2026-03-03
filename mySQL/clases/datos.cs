@@ -8,7 +8,7 @@ namespace mySQL.clases
 {
     internal class datos
     {
-        string cadenaConexion = "server=localhost; user=prueba; Uid=root; pwd=1234;";
+        string cadenaConexion = "server=localhost; user=prueba; Uid=root; pwd=1234;Database=escoalar";
         MySqlConnection conexion;
         private void conectar()
         {
@@ -57,6 +57,26 @@ namespace mySQL.clases
             }
         }
 
+        public bool ejecutarComando(string comando)
+        {
+            try
+            {
+                conectar();
+                MySqlCommand cmd = new MySqlCommand(comando, conexion);
+                cmd.ExecuteNonQuery();
+                return true;    
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine("Error: " + ex.Message);
+                return false;
+            }
+            finally
+            {
+                desconectar();
+            }
+
+        }
     }
 }
 

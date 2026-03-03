@@ -3,7 +3,9 @@ version: "3.8"
 
 services:
    mysql:
-    image: mysql:8.0
+    image: mysql:lastest
+    command : --default-authentication-plugin=mysql_native_password
+              --bind-address=0.0.0.0 
     container_name: mysql_server
     restart: always
     environment:
@@ -16,7 +18,6 @@ services:
 
     volumes:
       - mysql_data:/var/lib/mysql
-    command: --bind-address=0.0.0.0 
     networks: 
       - mysql_network
 volumes:
